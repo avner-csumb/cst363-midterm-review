@@ -1,0 +1,5 @@
+a,b,c
+A,1,foo
+B,3,baz
+C,4,NULL
+NULL,2,bar
