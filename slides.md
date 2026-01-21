@@ -84,6 +84,8 @@ INSERT INTO employees (id, name) VALUES (102, 'Smith');
 
 ## Primary Key Constraints
 
+<div class="p-5">
+
 
 - Max 1 primary key
 - Cannot be NULL
@@ -108,6 +110,9 @@ CREATE TABLE teams (
 
 
 *Unique Key (UNIQUE constraint)
+
+
+</div>
 
 
 ---
